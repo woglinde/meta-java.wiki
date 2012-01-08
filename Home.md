@@ -1,14 +1,14 @@
 # Welcome to the meta-java wiki!
 
-## meta-java openjdk-6 cross-compilation tutorial using oe-core/meta-or on Debian/Ubuntu hosts.
-You will need about 40gb of free hard disk drive space, a fast internet connection and about 12h  compilation time on a 2Gb RAM AMD 64 Live system in order to complete this tutorial.
+## meta-java openjdk-6 cross-compilation tutorial using oe-core/meta-oe on Debian/Ubuntu hosts.
+You will need about 40gb of free hard disk drive space, a fast Internet connection and about 12h  compilation time on a 2Gb RAM, AMD 64 Live system in order to complete this tutorial.
 
     # First we need to install all packages needed to clone and run OpenEmbedded-core on Debian/Ubuntu.
     # OpenEmbedded will stop and print all the packages you need if they are not already installed.
     # svn are provided by the subversion package and
-    # makeinfo are provided by the texinfo package."
+    # makeinfo are provided by the texinfo package.
 
-    sudo apt-get install git g++ diffstat texi2html texinfo subversion chrpath `
+    sudo apt-get install git g++ diffstat texi2html texinfo subversion chrpath
 
     # Clone the main oe-core git layer, bitbake and all the required sub-layers that meta-java depend on:
     # oe-core git = 68.02 MiB
@@ -24,7 +24,7 @@ You will need about 40gb of free hard disk drive space, a fast internet connecti
 
     # Initialize the oe-core build environment and edit configuration files 
     # 
-    # This followinG command line line will create your build directory, setup your build environment,
+    # This following command line line will create your build directory, setup your build environment,
     # automatically place the current work directory inside the build dir and
     # print out some useful information on how to bitbake packages.
     # You can rerun this command every time you want to re-setup your build environment!
@@ -70,5 +70,6 @@ You will need about 40gb of free hard disk drive space, a fast internet connecti
       "
     # Done with bblayers.conf editing!
 
-    # Finally we are ready to start the bitbake cross compilation build of openjdk-6 and all its dependencies!
+    # Finally we are ready to start the bitbake cross compilation
+    # build of openjdk-6 and all its dependencies!
     bitbake openjdk-6
