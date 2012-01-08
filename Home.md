@@ -7,8 +7,9 @@ You will need about 40gb of free hard disk drive space, a fast Internet connecti
     # OpenEmbedded will stop and print all the packages you need if they are not already installed.
     # svn are provided by the subversion package and
     # makeinfo are provided by the texinfo package.
+    # libgl1-mesa-dev libglu1-mesa-dev libsdl1.2-dev are needed to build qemu-native
 
-    sudo apt-get install git g++ diffstat texi2html texinfo subversion chrpath
+    sudo apt-get install git g++ diffstat texi2html texinfo subversion chrpath libgl1-mesa-dev libglu1-mesa-dev libsdl1.2-dev
 
     # Clone the main oe-core git layer, bitbake and all the required sub-layers that meta-java depend on:
     # oe-core git = 68.02 MiB
