@@ -1,6 +1,6 @@
 # Welcome to the meta-java wiki!
 
-## meta-java openjdk-6 cross-compilation tutorial using oe-core/meta-oe on Debian/Ubuntu hosts.
+## meta-java openjdk-6 cross-compilation tutorial using oe-core+meta-java on Debian/Ubuntu hosts.
 You will need about 40gb of free hard disk drive space, a fast Internet connection and about 12h  compilation time on a 2Gb RAM, AMD 64 Live system in order to complete this tutorial.
 
     # First we need to install all packages needed to clone and run OpenEmbedded-core on Debian/Ubuntu.
