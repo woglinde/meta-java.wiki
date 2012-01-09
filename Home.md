@@ -23,8 +23,7 @@ You will need about 40gb of free hard disk drive space, a fast Internet connecti
     git clone git://git.openembedded.org/meta-openembedded
     git clone https://github.com/woglinde/meta-java.git
 
-
-
+## Initialize the oe-core build environment 
     # Initialize the oe-core build environment and edit configuration files 
     # 
     # This following command line line will create your build directory, setup your build environment,
@@ -34,7 +33,7 @@ You will need about 40gb of free hard disk drive space, a fast Internet connecti
 
     . ./oe-init-build-env
 
-## option A manually edit the conf/*.conf files to enable the meta-java layer and run bitbake
+### option A manually edit the conf/*.conf files to enable the meta-java layer and run bitbake
 
     # The default created configuration files inside the build dir are missing all the extra layers 
     # that we need so we need to update the two configuration files conf/local.conf and conf/bblayers.conf 
@@ -82,7 +81,7 @@ You will need about 40gb of free hard disk drive space, a fast Internet connecti
     # run bitbake from inside your build dir!
     bitbake openjdk-6
 
-## option B run Hob to bring up a GUI where you can configure a rootfs image with openjdk-6 included
+### option B run Hob to bring up a GUI where you can configure a rootfs image with openjdk-6 included
 
     # Hob are a nice GUI where you can prepare a complete rootfs including all the extra packages you need.
     # you can add the meta-oe and meta-java layers from inside Hob!
