@@ -23,6 +23,8 @@ You will need about 40gb of free hard disk drive space, a fast Internet connecti
     git clone git://git.openembedded.org/meta-openembedded
     git clone https://github.com/woglinde/meta-java.git
 
+
+
     # Initialize the oe-core build environment and edit configuration files 
     # 
     # This following command line line will create your build directory, setup your build environment,
