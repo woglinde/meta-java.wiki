@@ -77,10 +77,12 @@ You will need about 40gb of free hard disk drive space, a fast Internet connecti
     # build of openjdk-6 and all its dependencies!
     # During this bitbake step
     # 2.8Gb of source-code data will be fetched and placed into the build/download directory.
+    # run bitbake from inside your build dir!
     bitbake openjdk-6
 
 ## option B run Hob to bring up a GUI where you can configure a rootfs image with openjdk-6 included
 
     # Hob are a nice GUI where you can prepare a complete rootfs including all the extra packages you need.
     # you can add the meta-oe and meta-java layers from inside Hob!
+    # run hob from inside your build dir!
     hob
