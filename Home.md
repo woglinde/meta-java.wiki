@@ -73,4 +73,6 @@ You will need about 40gb of free hard disk drive space, a fast Internet connecti
 
     # Finally we are ready to start the bitbake cross compilation
     # build of openjdk-6 and all its dependencies!
+    # During this bitbake step
+    # 2.8Gb of source-code data will be fetched and placed into the build/download directory.
     bitbake openjdk-6
