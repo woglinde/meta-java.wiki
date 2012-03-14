@@ -46,7 +46,8 @@ You will need about 40gb of free hard disk drive space, a fast Internet connecti
     
     PREFERRED_PROVIDER_virtual/java-native = "jamvm-native"
     PREFERRED_PROVIDER_virtual/javac-native = "ecj-bootstrap-native"
-    PREFERRED_VERSION_cacaoh-native = "0.99.3"
+    
+    PREFERRED_VERSION_openjdk-6-jre = "6b24-1.11.1"
     PREFERRED_VERSION_icedtea6-native = "1.8.11"
     
     # A good idea are to read through the whole local.conf file and at least update/set
